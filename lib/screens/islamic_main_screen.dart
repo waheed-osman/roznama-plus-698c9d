@@ -117,28 +117,28 @@ class IslamicMainScreen extends StatelessWidget {
               mainAxisSpacing: 10,
               childAspectRatio: 0.85,
               children: [
-                _buildGridItem(context, 'البحث', Icons.search_rounded, primaryColor, () {
+                _buildGridItem('البحث', Icons.search_rounded, primaryColor, () {
                   _showInfoDialog(context, 'البحث في القرآن', 'ميزة البحث المتقدم عن الآيات والكلمات.');
                 }),
-                _buildGridItem(context, 'تلاوة', Icons.mic_rounded, primaryColor, () {
+                _buildGridItem('تلاوة', Icons.mic_rounded, primaryColor, () {
                   _showInfoDialog(context, 'تلاوة القرآن', 'استماع لأبرز القراء والمصحف المرتل.');
                 }),
-                _buildGridItem(context, 'صفحات', Icons.book_rounded, primaryColor, () {
+                _buildGridItem('صفحات', Icons.book_rounded, primaryColor, () {
                   _showInfoDialog(context, 'صفحات المصحف', 'تصفح صفحات المصحف العثماني الشريف.');
                 }),
-                _buildGridItem(context, 'آيات', Icons.list_alt_rounded, primaryColor, () {
+                _buildGridItem('آيات', Icons.list_alt_rounded, primaryColor, () {
                   _showInfoDialog(context, 'قائمة الآيات', 'حفظ الآيات والمفضلة.');
                 }),
-                _buildGridItem(context, 'مشاعري', Icons.favorite_rounded, primaryColor, () {
+                _buildGridItem('مشاعري', Icons.favorite_rounded, primaryColor, () {
                   _showInfoDialog(context, 'آيات لمشاعري', 'آيات تتناسب مع حالتك النفسية والوجدانية.');
                 }),
-                _buildGridItem(context, 'ترجمة', Icons.language_rounded, primaryColor, () {
+                _buildGridItem('ترجمة', Icons.language_rounded, primaryColor, () {
                   _showInfoDialog(context, 'ترجمة المعاني', 'ترجمة معاني القرآن الكريم للغات العالمية.');
                 }),
-                _buildGridItem(context, 'العلوم', Icons.auto_stories_rounded, primaryColor, () {
+                _buildGridItem('العلوم', Icons.auto_stories_rounded, primaryColor, () {
                   _showInfoDialog(context, 'علوم القرآن', 'أسباب النزول، الناسخ والمنسوخ، وإعجاز القرآن.');
                 }),
-                _buildGridItem(context, 'التفسير', Icons.menu_book_rounded, primaryColor, () {
+                _buildGridItem('التفسير', Icons.menu_book_rounded, primaryColor, () {
                   _showInfoDialog(context, 'التفسير الميسر', 'التفسير المعتمد لتفهم معاني الآيات العظيمة.');
                 }),
               ],
