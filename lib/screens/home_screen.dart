@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'calendar_screen.dart';
-import 'islamic_screen.dart';
+import 'islamic_main_screen.dart';
 import 'tools_screen.dart';
 import 'health_screen.dart';
 import '../core/app_theme.dart';
@@ -13,11 +13,11 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  int _currentIndex = 0;
+  int _currentIndex = 1; // الافتراضي هو "الإسلاميات" بناءً على طلب الشاشة الرئيسية الجديدة
 
   final List<Widget> _screens = const [
     CalendarScreen(),
-    IslamicScreen(),
+    IslamicMainScreen(),
     ToolsScreen(),
     HealthScreen(),
   ];
@@ -33,6 +33,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
         bottomNavigationBar: BottomNavigationBar(
           currentIndex: _currentIndex,
+          type: BottomNavigationBarType.fixed,
           onTap: (index) {
             setState(() {
               _currentIndex = index;
@@ -41,11 +42,11 @@ class _HomeScreenState extends State<HomeScreen> {
           items: const [
             BottomNavigationBarItem(
               icon: Icon(Icons.calendar_month_rounded),
-              label: 'الروزنامة',
+              label: 'التقويم',
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.mosque_rounded),
-              label: 'الإسلاميات',
+              label: 'إسلاميات',
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.handyman_rounded),
@@ -61,3 +62,4 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
+
