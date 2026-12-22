@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:rozmana_plus/models/shopping_item.dart';
+import 'package:roznama_plus/models/shopping_item.dart';
 
 void main() {
   test('ShoppingItem model serialization test', () {
